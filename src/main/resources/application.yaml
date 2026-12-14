@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: seatpulse
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/seatpulse_db
+    username: seatpulse_user
+    password: seatpulse_password
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 15
+      minimum-idle: 5
+      connection-timeout: 3000
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+app:
+  jwt:
+    secret: c2VhdHB1bHNlLXN1cGVyLXNlY3JldC1qd3Qta2V5LWZvci1sb2NhbC1kZXYtMjAyNg==
+    expiration-ms: 86400000
+  payment:
+    webhook-secret: whsec_seatpulse_local_secret_2026
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
