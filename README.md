@@ -1,4 +1,4 @@
-# SeatPulse — High-Concurrency Event Ticketing & Seat-Locking Engine
+# SeatPulse — High-Concurrency Event & Venue Ticketing Engine
 
 SeatPulse is a production-grade backend ticketing engine built with **Java 21**, **Spring Boot 4.2**, and **PostgreSQL 17**. It solves the classic distributed ticketing race condition—preventing double-bookings, database deadlocks, and duplicate payment charges when thousands of users attempt to reserve the same seats simultaneously.
 
